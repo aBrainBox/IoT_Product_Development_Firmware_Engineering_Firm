@@ -957,7 +957,8 @@ img {
   }
 
   .featured-blog-img {
-    min-height: 250px;
+    aspect-ratio: 16/9;
+    min-height: auto;
   }
 
   .featured-blog-content {
